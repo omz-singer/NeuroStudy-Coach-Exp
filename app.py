@@ -12,6 +12,7 @@ from src.config import APP_NAME
 from src.db import init_db
 from src.ui.components import render_placeholder_section
 from src.ui.assignments import render_assignments_page
+from src.ui.schedule import render_schedule_page
 
 # Initialise DB on startup
 init_db()
@@ -35,7 +36,7 @@ selected = st.sidebar.radio("Section", SECTION_OPTIONS, label_visibility="collap
 if selected == "Assignments":
     render_assignments_page()
 elif selected == "Study Schedule":
-    render_placeholder_section("Study Schedule", "Scaffold placeholder. Day-by-day study plan will appear here.")
+    render_schedule_page()
 elif selected == "Learning Materials":
     render_placeholder_section("Learning Materials", "Coming soon. Upload and search course materials here.")
 elif selected == "Progress Dashboard":
